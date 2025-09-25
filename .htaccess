@@ -1,0 +1,8 @@
+# Ativa o mecanismo de reescrita
+RewriteEngine On
+
+# Redireciona /painel para index.php
+RewriteRule ^painel/?$ index.php [L]
+
+# Redireciona a raiz (/) para inicio.php
+RewriteRule ^$ inicio.php [L]
